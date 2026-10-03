@@ -17,12 +17,12 @@ cotización de costo de envío con EnvíoClick, pedidos a la medida y panel admi
 
 | Página | Qué encontrarás |
 | --- | --- |
-| [Desarrollo local] | Cómo levantar la app en tu máquina (venv, migraciones, admin) |
-| [Estructura del proyecto] | Mapa de archivos, modelo de datos y flujos clave |
-| [Pagos con MercadoPago] | Brick, webhook y confirmación idempotente del pago |
-| [Costo de envío] | Reglas de gratis, cotización EnvíoClick y tarifa de zona |
-| [Notificaciones] | Correos al cliente y avisos al admin por Telegram |
-| [Despliegue] | Subida a PythonAnywhere y variables de entorno |
+| [[Desarrollo local]] | Cómo levantar la app en tu máquina (venv, migraciones, admin) |
+| [[Estructura del proyecto]] | Mapa de archivos, modelo de datos y flujos clave |
+| [[Pagos con MercadoPago]] | Brick, webhook y confirmación idempotente del pago |
+| [[Costo de envío]] | Reglas de gratis, cotización EnvíoClick y tarifa de zona |
+| [[Notificaciones]] | Correos al cliente y avisos al admin por Telegram |
+| [[Despliegue]] | Subida a PythonAnywhere y variables de entorno |
 
 ## Convenciones rápidas
 
